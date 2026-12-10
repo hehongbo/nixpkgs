@@ -39,6 +39,10 @@ buildDunePackage (finalAttrs: {
       url = "https://xenbits.xenproject.org/xsa/xsa512-oxenstored-2.patch";
       hash = "sha256-1u/X7hRA1omTVK5lRKrzyY0eIQC9zcea6XyGE3mEgeE=";
     })
+    (fetchpatch {
+      url = "https://github.com/xapi-project/oxenstored/commit/7b014cb7873efa6fb8e5c7067796e5fed2e757f3.patch";
+      hash = "sha256-47eoUtTOslWWSROx5p5zscxVcm8b/48YARhHR/zPw+Q=";
+    })
   ];
 
   buildInputs = [
